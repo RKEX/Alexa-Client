@@ -45,24 +45,24 @@ extern "C" {
 // ============================================================
 // ---------------------- CONFIG -----------------------------
 // ============================================================
-#define WIFI_SSID        "Gandiva 2.4G"
+#define WIFI_SSID        "YOUR_WIFI_SSID"
 #define WIFI_PASSWORD    "YOUR_WIFI_PASSWORD"
 
 #define GEMINI_MODEL          "gemini-3.8-live"
 #define GEMINI_BRIDGE_HOST    "alexa-server-f10a.onrender.com"
 #define GEMINI_BRIDGE_PATH    "/ws/gemini-bridge"
 
-#define APPS_SCRIPT_URL  "https://script.google.com/macros/s/AKfycbwRwNIy_Rk-bi4c2KrJGGilmBi7VJYytRkHRFLd6NaRCH9TugQ5LJ-pNX5ol0m6i7Yb/exec"
-#define RENDER_SCIENCE_QUERY_URL "https://alexa-server-f10a.onrender.com/api/science/query"
-#define EDGE_SERVER_BASE "https://alexa-server-f10a.onrender.com" 
+#define APPS_SCRIPT_URL  "YOUR_APPSCRIPT_URL"
+#define RENDER_SCIENCE_QUERY_URL "YOUR_RENDER_URL"
+#define EDGE_SERVER_BASE "YOUR_EDGE_SERVER_RENDER_URL" 
 
-#define DEFAULT_CITY "Barasat"
-#define DEFAULT_PIN  "700124"
-#define DEFAULT_STATE "West Bengal"
-#define DEFAULT_COUNTRY "India"
+#define DEFAULT_CITY "YOUR_CITY"
+#define DEFAULT_PIN  "YOUR_PINCODE"
+#define DEFAULT_STATE "YOUR_STATE"
+#define DEFAULT_COUNTRY "YOUR_COUNTRY"
 
-#define LAT "22.7261"
-#define LON "88.4750"
+#define LAT "YOUR_LATITUDE"
+#define LON "YOUR_LONGITUDE"
 
 #define MIC_SD   8
 #define MIC_WS   46
